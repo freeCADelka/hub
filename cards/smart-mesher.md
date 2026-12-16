@@ -15,3 +15,9 @@
 - License: Apache-2.0 for original materials. External solver rights are separate.
 
 Release links are activated when the checked Preview is published. See repository Releases for actual availability.
+
+Local service data: the GUI stores only its language preference in
+`%LOCALAPPDATA%/SCAD LIRA Toolbox/Smart Mesher/language.txt`. Optional COM integration discovers
+installed LIRA components through the Windows registry. The passport's selected-file scope describes
+project data; these service operations are additional disclosed behavior. The passport does not enforce
+an operating-system sandbox. Review the source and use the manual integration procedure before design use.
