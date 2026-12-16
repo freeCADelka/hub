@@ -1,5 +1,3 @@
-**English** | [Русский](README.md)
-
 # freeCADelka
 
 Engineers create. AI assists. The community improves.
@@ -10,7 +8,7 @@ tools with transparent source, documented limits and independent review. Officia
 original code is Apache-2.0 and commercial use is permitted.
 
 The ecosystem welcomes standalone applications, CAD/BIM automation, engineering libraries, plugins,
-scripts, MCP servers and agent skills. Russian is the primary community language, with English entry points.
+scripts, MCP servers and agent skills. English is the primary language for public project descriptions and community entry points.
 It serves structural engineers, architects, MEP designers, BIM specialists, geotechnical engineers,
 estimators, construction planners, developers and students.
 
