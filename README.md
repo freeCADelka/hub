@@ -1,26 +1,31 @@
-[English](README.en.md) | **Русский**
+# freeCADelka
 
-# freeCADelka · каталог
+Engineers create. AI assists. The community improves.
 
-**Инженеры создают. ИИ помогает. Сообщество совершенствует.**
+freeCADelka is an open engineering ecosystem for civil and structural engineering. Domain specialists,
+including engineers without a programming background, can use AI to develop, share and maintain accessible
+tools with transparent source, documented limits and independent review. Official distributions are free;
+original code is Apache-2.0 and commercial use is permitted.
 
-Открытые бесплатные приложения, библиотеки, плагины, скрипты, MCP-серверы и навыки ИИ
-для строительного проектирования. Основной язык сообщества — русский.
-Для конструкторов, архитекторов, проектировщиков сетей, BIM-специалистов, геотехников,
-сметчиков, организаторов строительства, разработчиков и студентов.
+The ecosystem welcomes standalone applications, CAD/BIM automation, engineering libraries, plugins,
+scripts, MCP servers and agent skills. English is the primary language for public project descriptions and community entry points.
+It serves structural engineers, architects, MEP designers, BIM specialists, geotechnical engineers,
+estimators, construction planners, developers and students.
 
-Стадия: первоначальное развёртывание Bootstrap, независимые проверяющие ещё не назначены.
-**Официально допущенных инженерных приложений пока нет.**
+The flagship [SCAD LIRA Toolbox](https://github.com/freeCADelka/scad_lira) contains two independent Windows
+C#/.NET Framework applications: Model Converter 0.1.0 Preview and Smart Mesher 0.14.0 Preview.
+They address text model exchange, explicit-load auditing, quad mesh generation and result-driven refinement.
+See [application cards](catalog.md), source documentation, system requirements and current limitations.
+Future open-format integrations include IFC/BIM, FreeCAD, OpenSees and CalculiX; they are not yet implemented.
 
-[Каталог и направления](catalog.md) · [Первый вклад и работа с ИИ](docs/getting-started.md)
-· [Управление](docs/governance.md) · [Допуск](docs/catalog-trust.md) · [Безопасность](SECURITY.md)
+Project metadata is validated against schemas/app.schema.json and can include multiple categories.
+Catalog admission is independent of author claims. No independently verified engineering admission exists
+at this stage. Software tests do not replace a qualified engineer's responsibility.
 
-Приложения добавляются паспортом app.yaml через PR. Один проект может иметь несколько категорий.
-Каталог проверяет схему и отдельно хранит решения о допуске для конкретного коммита.
-Предложения — [Issues](https://github.com/freeCADelka/hub/issues/new/choose),
-обсуждения — [Discussions](https://github.com/freeCADelka/hub/discussions), после их включения.
-Крупные приложения получают отдельные репозитории; небольшие однородные инструменты можно объединять.
+[Contribute](CONTRIBUTING.en.md) · [Security](SECURITY.en.md) · [AI-assisted development](docs/ai-assisted-development.md)
+· [Six-month roadmap](docs/roadmap-six-months.md) · [Issues](https://github.com/freeCADelka/hub/issues)
+· [Discussions](https://github.com/freeCADelka/hub/discussions).
 
-Лицензия новых исходников и документации — Apache-2.0. Бесплатность официальных выпусков —
-политика проекта; лицензия допускает коммерческое использование производных продуктов.
-freeCADelka — независимый проект, официальная связь с FreeCAD, ЛИРА, SCAD, Autodesk не заявляется.
+The organization is bootstrapping with one owner; independent reviewers and backup maintainers are being
+recruited through real contributions. No activity, adoption or OpenAI support is fabricated. This is an
+independent project and does not claim affiliation with engineering software vendors or OpenAI.
